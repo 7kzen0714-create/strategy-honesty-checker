@@ -1,0 +1,26 @@
+{
+  "trend": {
+    "seeds": 200,
+    "median_strategy_return": 0.29057208305966165,
+    "median_buy_hold_return": 0.5019095899397157,
+    "median_strategy_mdd": -0.06946498579153715,
+    "median_buy_hold_mdd": -0.06877846111310926,
+    "median_trades": 13.0,
+    "strategy_beats_baseline_share": 0.025
+  },
+  "ranging": {
+    "seeds": 200,
+    "median_strategy_return": -0.15998470717912444,
+    "median_buy_hold_return": 0.0010737607681950978,
+    "median_strategy_mdd": -0.21656389433355666,
+    "median_buy_hold_mdd": -0.15767348157467082,
+    "median_trades": 18.0,
+    "strategy_beats_baseline_share": 0.04
+  },
+  "assumptions": {
+    "days": 250,
+    "cost_per_switch": 0.001,
+    "rule": "hold when MA5 > MA20, cash otherwise, 1-day lag",
+    "data": "synthetic, seeded, reproducible"
+  }
+}
